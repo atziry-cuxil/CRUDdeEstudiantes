@@ -93,7 +93,6 @@ const EstudianteProvider = ({ children }) => {
         
     }
 
-
     const [isModalOpen, setIsModalOpen] = useState(false)
     const [estudianteEnEdicion, setEstudianteEnEdicion] = useState(null)
 
